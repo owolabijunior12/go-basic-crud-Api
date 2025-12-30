@@ -1,4 +1,4 @@
-module github.com/yourname/crud-api
+module github.com/owolabijunior12/go-basic-crud-Api
 
 go 1.21
 
